@@ -602,7 +602,7 @@ The message may be an argument or standard input, so a session that just went
 wrong can be sent as it stands:
 
   findopera feedback \"the template docs do not mention escaping\"
-  findopera organize ~/Music 2>&1 | findopera feedback --kind bug
+  findopera organize ~/Music 2>&1 | findopera feedback
 
 Add --email if you want an answer; nothing is sent to it otherwise, and it is
 not published. The version of this program goes along with the message, since
@@ -1298,10 +1298,6 @@ struct FeedbackArgs {
     /// What you want to say. Omit to read it from standard input.
     #[arg(value_name = "MESSAGE")]
     message: Option<String>,
-    /// What this is about.
-    #[arg(long, value_name = "KIND", default_value = "general",
-          value_parser = ["bug", "suggestion", "error", "recording", "album", "general"])]
-    kind: String,
     /// Where to reach you, if you want an answer.
     #[arg(long, value_name = "ADDRESS")]
     email: Option<String>,
@@ -3158,7 +3154,6 @@ fn cmd_feedback(ui: &mut Session, args: FeedbackArgs) -> i32 {
     let payload = match api.post(
         SAY,
         Some(serde_json::json!({
-            "kind": args.kind,
             "message": message,
             "email": args.email,
             "url": about,

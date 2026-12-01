@@ -155,7 +155,6 @@ pub const TYPES: &[Type] = &[
             InputField { name: "imslpUrl", json: "string", required: false, about: "This record's page on IMSLP, the Petrucci Music Library: the composer's category page, which lists their works.\n\nAny address of the page on imslp.org is accepted, and it is stored and\nreturned in one form, for example https://imslp.org/wiki/Category:Verdi,_Giuseppe.\nSend null or an empty string to remove it." },
             InputField { name: "operaclassId", json: "integer", required: false, about: "" },
             InputField { name: "spotifyArtistId", json: "string", required: false, about: "" },
-            InputField { name: "wikipediaImageId", json: "string", required: false, about: "Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused." },
             InputField { name: "wikipediaUrl", json: "string", required: false, about: "" },
         ],
         edit: &[
@@ -166,7 +165,6 @@ pub const TYPES: &[Type] = &[
             InputField { name: "lastName", json: "string", required: false, about: "" },
             InputField { name: "operaclassId", json: "integer", required: false, about: "" },
             InputField { name: "spotifyArtistId", json: "string", required: false, about: "" },
-            InputField { name: "wikipediaImageId", json: "string", required: false, about: "Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused." },
             InputField { name: "wikipediaUrl", json: "string", required: false, about: "" },
         ],
         composite: None,
@@ -191,7 +189,6 @@ pub const TYPES: &[Type] = &[
             InputField { name: "died", json: "integer", required: false, about: "" },
             InputField { name: "operaclassId", json: "integer", required: false, about: "" },
             InputField { name: "spotifyArtistId", json: "string", required: false, about: "" },
-            InputField { name: "wikipediaImageId", json: "string", required: false, about: "Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused." },
             InputField { name: "wikipediaUrl", json: "string", required: false, about: "" },
         ],
         edit: &[
@@ -201,7 +198,6 @@ pub const TYPES: &[Type] = &[
             InputField { name: "lastName", json: "string", required: false, about: "" },
             InputField { name: "operaclassId", json: "integer", required: false, about: "" },
             InputField { name: "spotifyArtistId", json: "string", required: false, about: "" },
-            InputField { name: "wikipediaImageId", json: "string", required: false, about: "Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused." },
             InputField { name: "wikipediaUrl", json: "string", required: false, about: "" },
         ],
         composite: None,
@@ -346,7 +342,6 @@ pub const TYPES: &[Type] = &[
             InputField { name: "languageId", json: "string", required: false, about: "" },
             InputField { name: "librettist", json: "string", required: false, about: "" },
             InputField { name: "operaclassId", json: "integer", required: false, about: "" },
-            InputField { name: "wikipediaImageId", json: "string", required: false, about: "Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused." },
             InputField { name: "wikipediaUrl", json: "string", required: false, about: "" },
         ],
         edit: &[
@@ -357,7 +352,6 @@ pub const TYPES: &[Type] = &[
             InputField { name: "librettist", json: "string", required: false, about: "" },
             InputField { name: "operaclassId", json: "integer", required: false, about: "" },
             InputField { name: "title", json: "string", required: false, about: "" },
-            InputField { name: "wikipediaImageId", json: "string", required: false, about: "Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused." },
             InputField { name: "wikipediaUrl", json: "string", required: false, about: "" },
         ],
         composite: None,
@@ -500,7 +494,6 @@ pub const TYPES: &[Type] = &[
             InputField { name: "died", json: "integer", required: false, about: "" },
             InputField { name: "operaclassId", json: "integer", required: false, about: "" },
             InputField { name: "spotifyArtistId", json: "string", required: false, about: "" },
-            InputField { name: "wikipediaImageId", json: "string", required: false, about: "Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused." },
             InputField { name: "wikipediaUrl", json: "string", required: false, about: "" },
         ],
         edit: &[
@@ -510,7 +503,6 @@ pub const TYPES: &[Type] = &[
             InputField { name: "lastName", json: "string", required: false, about: "" },
             InputField { name: "operaclassId", json: "integer", required: false, about: "" },
             InputField { name: "spotifyArtistId", json: "string", required: false, about: "" },
-            InputField { name: "wikipediaImageId", json: "string", required: false, about: "Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused." },
             InputField { name: "wikipediaUrl", json: "string", required: false, about: "" },
         ],
         composite: None,

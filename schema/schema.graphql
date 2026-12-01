@@ -259,10 +259,6 @@ input CreateComposerInput {
   lastName: String!
   operaclassId: Int
   spotifyArtistId: String
-  """
-  Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused.
-  """
-  wikipediaImageId: String @deprecated(reason: "Set `wikipediaUrl` instead.")
   wikipediaUrl: String
 }
 
@@ -273,10 +269,6 @@ input CreateConductorInput {
   lastName: String!
   operaclassId: Int
   spotifyArtistId: String
-  """
-  Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused.
-  """
-  wikipediaImageId: String @deprecated(reason: "Set `wikipediaUrl` instead.")
   wikipediaUrl: String
 }
 
@@ -336,10 +328,6 @@ input CreateOperaInput {
   librettist: String
   operaclassId: Int
   title: String!
-  """
-  Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused.
-  """
-  wikipediaImageId: String @deprecated(reason: "Set `wikipediaUrl` instead.")
   wikipediaUrl: String
 }
 
@@ -395,10 +383,6 @@ input CreateSingerInput {
   lastName: String!
   operaclassId: Int
   spotifyArtistId: String
-  """
-  Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused.
-  """
-  wikipediaImageId: String @deprecated(reason: "Set `wikipediaUrl` instead.")
   wikipediaUrl: String
 }
 
@@ -569,10 +553,6 @@ input UpdateComposerInput {
   lastName: String
   operaclassId: Int
   spotifyArtistId: String
-  """
-  Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused.
-  """
-  wikipediaImageId: String @deprecated(reason: "Set `wikipediaUrl` instead.")
   wikipediaUrl: String
 }
 
@@ -583,10 +563,6 @@ input UpdateConductorInput {
   lastName: String
   operaclassId: Int
   spotifyArtistId: String
-  """
-  Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused.
-  """
-  wikipediaImageId: String @deprecated(reason: "Set `wikipediaUrl` instead.")
   wikipediaUrl: String
 }
 
@@ -646,10 +622,6 @@ input UpdateOperaInput {
   librettist: String
   operaclassId: Int
   title: String
-  """
-  Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused.
-  """
-  wikipediaImageId: String @deprecated(reason: "Set `wikipediaUrl` instead.")
   wikipediaUrl: String
 }
 
@@ -705,10 +677,6 @@ input UpdateSingerInput {
   lastName: String
   operaclassId: Int
   spotifyArtistId: String
-  """
-  Another name for `wikipediaUrl`, which it sets. Giving both with different values is refused.
-  """
-  wikipediaImageId: String @deprecated(reason: "Set `wikipediaUrl` instead.")
   wikipediaUrl: String
 }
 
